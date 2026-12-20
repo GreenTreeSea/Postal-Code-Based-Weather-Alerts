@@ -21,4 +21,8 @@ Python packages used:
   json
 
 ## Limitations
+Geoapify does not have a polygon for every postal code, instead some are represented by a point. When this is the case, my project will create a circle of surrounding points to check for nearby weather alerts. Since postal codes have different shapes and sizes, this method might not cover everyone living in that postal code.
 
+Not every kind of weather event is covered. See the covered list of events here: https://developers.google.com/maps/documentation/weather/weather-alerts
+
+The weather alert API does not cover every country either. See the covered list of countries under "Data Sources" here: https://developers.google.com/maps/documentation/weather/weather-alerts
