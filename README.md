@@ -4,7 +4,7 @@ This project finds nearby weather alerts for user supplied postal codes using th
 An example of the code's output is provided in the first issue.
 
 ## Using
-Run alert.py as main, enter your postal code/zip code, and your country code. You will have to enter the ISO 3166 country codes, provided in the iso_codes.csv file in this project.
+Run alert.py as main, enter your postal code/zip code, and your country code. You will have to enter the ISO 3166 country codes, provided in the iso_codes.csv file in this project. Use the alpha-2 country codes.
 
 Visualize results is set to False by default. Turn this to True to see the postal code and alert area polygons.
 
