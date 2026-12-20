@@ -16,7 +16,7 @@ API_Mode = "Google" #Current Alert API in use
 Alert_Key = "KEY" #Google or WeatherAPI key
 Postal_Key = "KEY" #Geoapify Key
 
-visualize_results = True #Shows the alert and postal code polygon on your browser
+visualize_results = False #Shows the alert and postal code polygon on your browser
 
 def get_alerts(lat, long):
     #print(f"retrieving: {lat}, {long}")
