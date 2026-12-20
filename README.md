@@ -12,12 +12,12 @@ Visualize results is set to False by default. Turn this to True to see the posta
 You will need to get a Google Weather API and Geoapify API key.
 
 Python packages used:
-  pandas
-  geopandas
-  geopy
-  shapely
-  webbrowser
-  requests
+  pandas, 
+  geopandas,
+  geopy,
+  shapely,
+  webbrowser,
+  requests,
   json
 
 ## Limitations
